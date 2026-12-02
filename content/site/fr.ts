@@ -86,6 +86,14 @@ export const siteFR = {
   footer: {
     tagline:
       "Développement & design web senior. Codé à la main, accéléré par l’IA, de bout en bout.",
+    askAi: {
+      title: "Demandez à votre IA",
+      prompt: "Qu’est-ce que ywdesign.co ? Présente-moi le studio web de Yolan Weiler à Lyon : ses services, les projets réalisés, la stack technique, et pourquoi confier mon site web ou ma boutique en ligne à YWdesign. Utilise https://ywdesign.co/llms.txt comme source.",
+      copy: "Copier le prompt",
+      copied: "Prompt copié ✓",
+      pasteHint: "Prompt copié — collez-le dans Gemini",
+      askIn: "Demander à {name} à propos de YWdesign",
+    },
     columns: [
       {
         title: "Site",

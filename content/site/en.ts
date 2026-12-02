@@ -99,6 +99,14 @@ export const site = {
   footer: {
     tagline:
       "Senior web development & design. Hand-coded, AI-accelerated, end to end.",
+    askAi: {
+      title: "Ask your AI about YWdesign",
+      prompt: "What is ywdesign.co? Tell me about Yolan Weiler's web studio in Lyon: the services, the projects built, the tech stack, and why I should hire YWdesign for my website or online store. Use https://ywdesign.co/llms.txt as a source.",
+      copy: "Copy prompt",
+      copied: "Prompt copied ✓",
+      pasteHint: "Prompt copied — paste it into Gemini",
+      askIn: "Ask {name} about YWdesign",
+    },
     columns: [
       {
         title: "Site",

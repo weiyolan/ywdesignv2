@@ -6,6 +6,12 @@
   (Netlify builds need git history; if unavailable `<lastmod>` is simply omitted)
 - JSON-LD: Person + ProfessionalService (`app/[lang]/layout.tsx`), Service + FAQPage +
   BreadcrumbList (service pages), CreativeWork + BreadcrumbList (case studies)
+- AI search (GEO): `/llms.txt` + `/llms-full.txt` (`app/llms*.txt/route.ts`, built from content
+  by `lib/llms.ts`, so they stay in sync); `app/robots.ts` explicitly allows AI crawlers
+  (GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, Claude-User, anthropic-ai,
+  PerplexityBot, Perplexity-User, Google-Extended, Applebot-Extended, Bingbot, CCBot)
+- JSON-LD also includes a `WebSite` node (`#website`), `knowsAbout` on the Person and a
+  `contactPoint` on the ProfessionalService
 - Optional ownership meta tags, emitted only when the env var is set (Netlify → Site
   configuration → Environment variables, then redeploy):
   - `GOOGLE_SITE_VERIFICATION` → `<meta name="google-site-verification">`
@@ -28,6 +34,11 @@
 - Performance → queries with high impressions / low CTR → rewrite that page's title/description
 - Queries at position 8–20 → strengthen that page's copy
 - Core Web Vitals + Enhancements (Breadcrumbs, FAQ) → no errors
+
+## Monthly check (AI search / GEO)
+- Ask ChatGPT, Perplexity, Claude and Gemini "who builds websites in Lyon?", "senior Next.js
+  developer France/Belgium", "création site web Lyon" etc. and note whether YWdesign is cited
+  (and with correct facts); check `/llms.txt` still lists every service and case study
 
 ## Growth backlog
 - Local landing pages (e.g. "création site web Lyon", nl/fr pages for Belgium)

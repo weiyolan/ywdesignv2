@@ -86,6 +86,14 @@ export const siteNL = {
   footer: {
     tagline:
       "Senior webdevelopment & design. Met de hand geschreven, AI-versneld, van begin tot eind.",
+    askAi: {
+      title: "Vraag het je AI",
+      prompt: "Wat is ywdesign.co? Vertel me over de webstudio van Yolan Weiler in Lyon: de diensten, de gerealiseerde projecten, de tech stack, en waarom ik YWdesign zou kiezen voor mijn website of webshop. Gebruik https://ywdesign.co/llms.txt als bron.",
+      copy: "Prompt kopiëren",
+      copied: "Prompt gekopieerd ✓",
+      pasteHint: "Prompt gekopieerd — plak hem in Gemini",
+      askIn: "Vraag {name} over YWdesign",
+    },
     columns: [
       {
         title: "Site",

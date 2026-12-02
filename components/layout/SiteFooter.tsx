@@ -1,5 +1,6 @@
 import { getSite } from "@/content/site";
 import { localizedHref, type Locale } from "@/lib/i18n";
+import { AskAi } from "@/components/shared/AskAi";
 
 export function SiteFooter({ lang }: { lang: Locale }) {
   const site = getSite(lang);
@@ -30,6 +31,7 @@ export function SiteFooter({ lang }: { lang: Locale }) {
       </div>
 
       <div className="wrap">
+        <AskAi data={site.footer.askAi} />
         <div className="foot-legal">
           {site.footer.legal.map((s) => (
             <span key={s}>{s}</span>
