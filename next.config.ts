@@ -11,6 +11,13 @@ const nextConfig: NextConfig = {
     return [
       { source: "/:lang(fr|en|nl)/work/spiree", destination: "/:lang/work", permanent: true },
       { source: "/work/spiree", destination: "/work", permanent: true },
+      // v1 site URLs still linked/indexed (404 since the v2 launch) → closest v2 page.
+      { source: "/aboutme", destination: "/fr/about", permanent: true },
+      { source: "/roadmap", destination: "/fr/services", permanent: true },
+      { source: "/contact", destination: "/fr#contact", permanent: true },
+      { source: "/:lang(fr|en|nl)/aboutme", destination: "/:lang/about", permanent: true },
+      { source: "/:lang(fr|en|nl)/roadmap", destination: "/:lang/services", permanent: true },
+      { source: "/:lang(fr|en|nl)/contact", destination: "/:lang#contact", permanent: true },
     ];
   },
 };

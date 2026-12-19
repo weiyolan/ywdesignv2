@@ -8,15 +8,15 @@ export const siteNL = {
 
   seo: {
     home: {
-      title: "YWdesign — Senior webdeveloper & designer, Lyon",
+      title: "YWdesign — Senior webdeveloper & designer · websites op maat",
       description:
         "Yolan — een senior developer die snelle, meertalige websites en webshops regel voor regel uitbouwt. Met de hand geschreven, AI-versneld. Beheerst, niet onderworpen.",
-      ogTitle: "YWdesign — Senior webdeveloper & designer, Lyon",
+      ogTitle: "YWdesign — Senior webdeveloper & designer · websites op maat",
       ogDescription:
         "Met de hand geschreven, AI-versnelde websites & webshops. Next.js · Sanity · GSAP · Stripe.",
     },
     work: {
-      title: "Werk",
+      title: "Werk — websites & webshops op maat",
       description:
         "Opgeleverd, in productie — geselecteerd klantenwerk: meertalige, snelle, conversiegerichte websites en webshops in België en daarbuiten.",
     },
@@ -26,7 +26,7 @@ export const siteNL = {
         "Geen WordPress, geen page builders — elke site wordt met de hand gebouwd op een moderne stack: Next.js, Sanity, GSAP, React, TypeScript en Tailwind. Hier zie je precies wat er onder de motorkap draait, en waarom elk onderdeel zijn plaats verdient.",
     },
     about: {
-      title: "Over",
+      title: "Over Yolan Weiler — senior webdeveloper",
       description:
         "Yolan — biomedisch ingenieur, developer en surfer die snelle, doordachte websites bouwt voor een wereldwijde positieve impact.",
     },
@@ -112,6 +112,7 @@ export const siteNL = {
           { label: "Website op maat", href: "/services/website" },
           { label: "Webshop", href: "/services/e-commerce" },
           { label: "Website redesign", href: "/services/redesign" },
+          { label: "Website in België", href: "/website-laten-maken-belgie" },
           { label: "Alle diensten", href: "/services" },
         ] as NavLink[],
       },

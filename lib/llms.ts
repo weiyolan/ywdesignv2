@@ -5,6 +5,7 @@ import { getProjects, order } from "@/content/work";
 import { getSite } from "@/content/site";
 import { localizedHref } from "@/lib/i18n";
 import { SITE_URL } from "@/lib/seo";
+import { landings } from "@/lib/landings";
 
 const LANG = "en" as const;
 const url = (path: string) => `${SITE_URL}${localizedHref(path, LANG)}`;
@@ -40,6 +41,7 @@ function pages() {
     `- [Services](${url("/services")}): ${oneLine(getServices(LANG).hub.seo.description)}`,
     `- [Technology](${url("/technology")}): ${oneLine(seo.technology.description)}`,
     `- [About](${url("/about")}): ${oneLine(seo.about.description)}`,
+    `- Belgium: [FR](${SITE_URL}${localizedHref("/" + landings.belgium.fr, "fr")}) · [NL](${SITE_URL}${localizedHref("/" + landings.belgium.nl, "nl")}): websites and stores for Belgian clients, in French, Dutch and English.`,
   ];
 }
 

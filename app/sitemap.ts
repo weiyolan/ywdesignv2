@@ -3,6 +3,7 @@ import type { MetadataRoute } from "next";
 import { locales, defaultLocale, localizedHref } from "@/lib/i18n";
 import { order } from "@/content/work";
 import { serviceSlugs } from "@/content/services";
+import { landingIds, landingPaths } from "@/lib/landings";
 
 const BASE = "https://ywdesign.co";
 
@@ -16,6 +17,7 @@ const SOURCES: Record<string, string[]> = {
   technology: ["content/technology", "app/[lang]/(site)/technology", "components/technology"],
   about: ["content/about", "app/[lang]/(site)/about", "components/about"],
   services: ["content/services", "app/[lang]/(site)/services"],
+  landing: ["content/landing", "app/[lang]/(site)/[landing]"],
 };
 
 // Last commit date for `files`, or undefined when git/history is unavailable
@@ -50,7 +52,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...order.map((s) => ({ path: `/work/${s}`, lastModified: dates.workDetail })),
   ];
 
-  return pages.flatMap(({ path, lastModified }) =>
+  // Geo landings: one entry per locale that has the page, hreflang limited to those.
+  const geo = landingIds.flatMap((id) => {
+    const paths = landingPaths(id);
+    const langs = locales.filter((l) => paths[l]);
+    const languages = {
+      ...Object.fromEntries(langs.map((l) => [l, BASE + localizedHref(paths[l]!, l)])),
+      "x-default": BASE + localizedHref(paths[defaultLocale] ?? paths[langs[0]]!, paths[defaultLocale] ? defaultLocale : langs[0]),
+    };
+    return langs.map((l) => ({
+      url: BASE + localizedHref(paths[l]!, l),
+      ...(dates.landing && { lastModified: dates.landing }),
+      alternates: { languages },
+    }));
+  });
+
+  return [...pages.flatMap(({ path, lastModified }) =>
     locales.map((l) => ({
       url: BASE + localizedHref(path, l),
       ...(lastModified && { lastModified }),
@@ -63,5 +80,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
         },
       },
     })),
-  );
+  ), ...geo];
 }

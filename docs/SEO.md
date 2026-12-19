@@ -12,6 +12,12 @@
   PerplexityBot, Perplexity-User, Google-Extended, Applebot-Extended, Bingbot, CCBot)
 - JSON-LD also includes a `WebSite` node (`#website`), `knowsAbout` on the Person and a
   `contactPoint` on the ProfessionalService
+- Geo landing pages (per-locale slugs, hreflang limited to the locales that have them):
+  `lib/landings.ts` (slug map) + `content/landing/*` (copy) + `app/[lang]/(site)/[landing]`.
+  Live: `/fr/creation-site-web-belgique` ↔ `/nl/website-laten-maken-belgie`. Add a market by
+  adding an id + slugs there and its copy; sitemap, hreflang and the locale switcher follow.
+- Redirects: legacy v1 URLs (`/aboutme`, `/roadmap`, `/contact`) in `next.config.ts`;
+  www → apex in one hop in `netlify.toml` (domain-level rules)
 - Optional ownership meta tags, emitted only when the env var is set (Netlify → Site
   configuration → Environment variables, then redeploy):
   - `GOOGLE_SITE_VERIFICATION` → `<meta name="google-site-verification">`
@@ -41,7 +47,9 @@
   (and with correct facts); check `/llms.txt` still lists every service and case study
 
 ## Growth backlog
-- Local landing pages (e.g. "création site web Lyon", nl/fr pages for Belgium)
+- Lyon landing page — only once there is Lyon-specific proof (local clients/reviews); until
+  then the home page carries "Lyon" and a second page would compete with it
+- Client footer credits: point to `https://ywdesign.co/fr` / `/nl` (not `http://www…`)
 - Articles/blog for long-tail queries
 - Backlinks: client footer credits, Malt/Codeur profiles, Awwwards/CSSDA submissions
 - `Review`/`AggregateRating` schema — only with real, on-page client testimonials

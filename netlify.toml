@@ -8,3 +8,19 @@
 # Official Next.js adapter — handles App Router, SSG and next/image on Netlify.
 [[plugins]]
   package = "@netlify/plugin-nextjs"
+
+# www → apex in ONE hop, for http and https alike (Netlify's built-ins chain
+# http://www → https://www → https://apex). Keeps the path; the app's proxy then
+# sends "/" to the visitor's locale (/fr, /nl, /en) — hard-coding /fr here would
+# send Dutch-speaking visitors from Belgian client sites to the French page.
+[[redirects]]
+  from = "http://www.ywdesign.co/*"
+  to = "https://ywdesign.co/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.ywdesign.co/*"
+  to = "https://ywdesign.co/:splat"
+  status = 301
+  force = true

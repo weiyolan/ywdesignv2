@@ -16,7 +16,7 @@ export const siteFR = {
         "Sites & boutiques codés à la main, accélérés par l’IA. Next.js · Sanity · GSAP · Stripe.",
     },
     work: {
-      title: "Réalisations",
+      title: "Réalisations — sites & boutiques sur mesure",
       description:
         "Livré, en production — projets clients sélectionnés : des sites et boutiques multilingues, rapides et orientés conversion, en Belgique et au-delà.",
     },
@@ -26,7 +26,7 @@ export const siteFR = {
         "Pas de WordPress, pas de page builders — chaque site est construit à la main sur une stack moderne : Next.js, Sanity, GSAP, React, TypeScript et Tailwind. Voici exactement ce qui tourne sous le capot, et pourquoi chaque pièce mérite sa place.",
     },
     about: {
-      title: "À propos",
+      title: "À propos — Yolan Weiler, développeur web senior",
       description:
         "Yolan — ingénieur biomédical, développeur et surfeur, qui construit des sites rapides et réfléchis pour un impact positif à l’échelle mondiale.",
     },
@@ -112,6 +112,7 @@ export const siteFR = {
           { label: "Site web sur mesure", href: "/services/website" },
           { label: "Boutique en ligne", href: "/services/e-commerce" },
           { label: "Refonte de site web", href: "/services/redesign" },
+          { label: "Site web en Belgique", href: "/creation-site-web-belgique" },
           { label: "Tous les services", href: "/services" },
         ] as NavLink[],
       },

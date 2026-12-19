@@ -24,6 +24,7 @@ export function pageMetadata({
   ogDescription,
   image,
   type = "website",
+  paths,
 }: {
   lang: Locale;
   path: string;
@@ -34,8 +35,13 @@ export function pageMetadata({
   ogDescription?: string;
   image?: { url: string; width: number; height: number; alt: string; type?: string };
   type?: "website" | "article";
+  // Per-locale paths for pages whose slug differs by language (geo landings);
+  // only the listed locales get an hreflang entry. Defaults to `path` everywhere.
+  paths?: Partial<Record<Locale, string>>;
 }): Metadata {
   const canonical = localizedHref(path, lang);
+  const alt = paths ?? Object.fromEntries(locales.map((l) => [l, path]));
+  const xDefault = alt[defaultLocale] ?? path;
   image ??= ogCard(lang, ogTitle ?? title);
   return {
     title: absoluteTitle ? { absolute: title } : title,
@@ -43,8 +49,10 @@ export function pageMetadata({
     alternates: {
       canonical,
       languages: {
-        ...Object.fromEntries(locales.map((l) => [l, localizedHref(path, l)])),
-        "x-default": localizedHref(path, defaultLocale),
+        ...Object.fromEntries(
+          locales.filter((l) => alt[l]).map((l) => [l, localizedHref(alt[l]!, l)]),
+        ),
+        "x-default": localizedHref(xDefault, alt[defaultLocale] ? defaultLocale : lang),
       },
     },
     openGraph: {

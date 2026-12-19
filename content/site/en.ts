@@ -28,7 +28,7 @@ export const site = {
         "Hand-coded, AI-accelerated websites & stores. Next.js · Sanity · GSAP · Stripe.",
     },
     work: {
-      title: "Work",
+      title: "Work — custom websites & online stores",
       description:
         "Shipped, in production — selected client work: multilingual, fast, conversion-focused websites and stores across Belgium and beyond.",
     },
@@ -38,7 +38,7 @@ export const site = {
         "No WordPress, no page builders — every site is hand-built on a modern stack: Next.js, Sanity, GSAP, React, TypeScript and Tailwind. Here's exactly what runs under the hood, and why each piece earns its place.",
     },
     about: {
-      title: "About",
+      title: "About Yolan Weiler — senior web developer",
       description:
         "Yolan — a biomedical engineer, developer and surfer building fast, considered websites for a global positive impact.",
     },
