@@ -39,10 +39,10 @@ export const belgiumFR = {
     { h: "Rapide et trouvé sur Google", p: "Pages statiques, images optimisées et données structurées dès le premier jour — des scores Lighthouse au top et un site visible sur Google.be." },
   ],
   cases: [
+    { slug: "yoga", note: "Belgique · bilingue" },
     { slug: "bermuda", note: "Anvers · NL · EN" },
     { slug: "analoog", note: "Anvers & Bruxelles · NL · EN · FR" },
     { slug: "milo", note: "Photographe belge · EN · NL · FR" },
-    { slug: "yoga", note: "Belgique · bilingue" },
   ],
   faq: [
     { q: "Vous êtes basé près de Lyon : travaillez-vous avec des clients belges ?", a: "Oui — la majorité de mes projets en production sont belges (Anvers, Bruxelles et au-delà). Tout le projet se fait à distance : appel de découverte, ateliers en visio, suivi par e-mail ou WhatsApp." },

@@ -26,10 +26,10 @@ export const belgiumNL = {
     { h: "Snel en vindbaar in Google", p: "Statische pagina’s, geoptimaliseerde beelden en structured data vanaf dag één — topscores in Lighthouse en een site die zichtbaar is op Google.be." },
   ],
   cases: [
+    { slug: "yoga", note: "België · tweetalig" },
     { slug: "bermuda", note: "Antwerpen · NL · EN" },
     { slug: "analoog", note: "Antwerpen & Brussel · NL · EN · FR" },
     { slug: "milo", note: "Belgische fotograaf · EN · NL · FR" },
-    { slug: "yoga", note: "België · tweetalig" },
   ],
   faq: [
     { q: "Je zit bij Lyon: werk je met Belgische klanten?", a: "Ja — het merendeel van mijn opgeleverde projecten is Belgisch (Antwerpen, Brussel en verder). Het hele project verloopt op afstand: kennismakingsgesprek, workshops via videocall, opvolging via e-mail of WhatsApp." },

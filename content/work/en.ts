@@ -9,7 +9,7 @@
 import type { Seg } from "@/content/home";
 
 export type Slug = "automatx" | "milo" | "nu" | "bermuda" | "ywdesign" | "analoog" | "yoga";
-export const order: Slug[] = ["automatx", "milo", "nu", "bermuda", "ywdesign", "analoog", "yoga"];
+export const order: Slug[] = ["yoga", "automatx", "milo", "nu", "bermuda", "ywdesign", "analoog"];
 
 /** A meta chip group head + body — the .ds-head / .sec-kicker intro of a section. */
 export type Head = {
