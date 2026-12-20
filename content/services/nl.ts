@@ -6,7 +6,7 @@ export const servicesNL = {
     seo: {
       title: "Diensten — website laten maken, webshop & redesign",
       description:
-        "Websites op maat, webshops en website-redesigns, met de hand geschreven in Lyon voor klanten in België, Frankrijk en daarbuiten. Snel, meertalig, SEO-klaar.",
+        "Websites op maat, webshops en website-redesigns voor klanten in Vlaanderen, Brussel en Frankrijk — van Antwerpen en Gent tot Leuven. Met de hand geschreven, snel, meertalig en SEO-klaar.",
     },
     eyebrow: "Diensten",
     title: "Wat ik voor je bouw.",
@@ -29,10 +29,10 @@ export const servicesNL = {
       seo: {
         title: "Website op maat laten maken",
         description:
-          "Een website op maat laten maken, vanaf nul met de hand geschreven: snel, meertalig, SEO-klaar en eenvoudig zelf aan te passen. Geen WordPress, geen templates.",
+          "Een website op maat laten maken in Antwerpen, Gent, Brussel of Leuven: met de hand geschreven, snel, meertalig, SEO-klaar en zelf aan te passen. Geen WordPress.",
       },
       hero: {
-        eyebrow: "Website op maat · Lyon, FR",
+        eyebrow: "Website op maat · Vlaanderen & Brussel",
         h1: [[{ t: "Een website gebouwd" }], [{ t: "vanaf " }, { t: "nul", accent: true, scramble: true }, { t: "." }]],
         sub: "Geen templates, geen page builders. Een site ontworpen rond je merk en je bezoekers, met de hand geschreven voor snelheid en vindbaarheid — en opgeleverd met een CMS dat je zelf beheert.",
       },
@@ -57,7 +57,7 @@ export const servicesNL = {
         { q: "Wat kost een website?", a: "Elke site krijgt een vaste prijs na een gratis kennismakingsgesprek — je kent de totale kost voor het werk begint. Geen verrassingen achteraf." },
         { q: "Kan ik de website zelf aanpassen?", a: "Ja. De content zit in een eenvoudig headless CMS (Sanity): je wijzigt zelf teksten, beelden en pagina's, en ik blijf beschikbaar voor alles wat structureel is." },
         { q: "Waarom geen WordPress of Wix?", a: "Een met de hand geschreven site is sneller, veiliger en beter vindbaar — geen plugin-updates, geen themabeperkingen, geen page-builder-ballast. Je krijgt precies de site die je nodig hebt." },
-        { q: "Werk je ook buiten Lyon?", a: "Ja — ik zit in Lyon en werk met klanten in België, Frankrijk en daarbuiten, in het Nederlands, Frans of Engels." },
+        { q: "Werk je ook voor klanten in Vlaanderen en Brussel?", a: "Ja — ik werk vanuit Lyon voor klanten in heel België, van Antwerpen en Gent tot Brussel en Leuven, in het Nederlands, Frans of Engels. Bermuda Events en Milo Weiler, allebei uit de regio Antwerpen, staan al live." },
       ],
     },
     {

@@ -18,7 +18,7 @@ export const siteNL = {
     work: {
       title: "Werk — websites & webshops op maat",
       description:
-        "Opgeleverd, in productie — geselecteerd klantenwerk: meertalige, snelle, conversiegerichte websites en webshops in België en daarbuiten.",
+        "Opgeleverd, in productie — geselecteerd klantenwerk: meertalige, snelle, conversiegerichte websites en webshops in Antwerpen, Brussel en daarbuiten.",
     },
     technology: {
       title: "De technologie — diepgaand",
