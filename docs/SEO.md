@@ -16,8 +16,9 @@
   `lib/landings.ts` (slug map) + `content/landing/*` (copy) + `app/[lang]/(site)/[landing]`.
   Live: `/fr/creation-site-web-belgique` ↔ `/nl/website-laten-maken-belgie`. Add a market by
   adding an id + slugs there and its copy; sitemap, hreflang and the locale switcher follow.
-- Redirects: legacy v1 URLs (`/aboutme`, `/roadmap`, `/contact`) in `next.config.ts`;
-  www → apex in one hop in `netlify.toml` (domain-level rules)
+- Redirects: legacy v1 URLs (`/aboutme`, `/roadmap`, `/contact`) with a locale prefix in `next.config.ts`
+  (unprefixed ones in `proxy.ts`, since Netlify runs it before config redirects).
+  `http://www` → apex is Netlify's built-in redirect (runs before netlify.toml rules; not changeable)
 - Optional ownership meta tags, emitted only when the env var is set (Netlify → Site
   configuration → Environment variables, then redeploy):
   - `GOOGLE_SITE_VERIFICATION` → `<meta name="google-site-verification">`

@@ -28,8 +28,26 @@ function getLocale(request: NextRequest): Locale {
   return defaultLocale;
 }
 
+// v1 site URLs that still get impressions/backlinks. Handled here, not in
+// next.config redirects: on Netlify this proxy runs first, so a config redirect
+// would cost an extra hop (/aboutme → /fr/aboutme → /fr/about).
+const LEGACY: Record<string, string> = {
+  "/aboutme": "/about",
+  "/roadmap": "/services",
+  "/contact": "/#contact",
+};
+
 export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
+
+  const legacy = LEGACY[pathname.replace(/\/$/, "")];
+  if (legacy) {
+    const url = request.nextUrl.clone();
+    const [path, hash] = legacy.split("#");
+    url.pathname = `/${getLocale(request)}${path === "/" ? "" : path}`;
+    url.hash = hash ?? "";
+    return NextResponse.redirect(url, 308);
+  }
 
   const hasLocale = locales.some(
     (l) => pathname === `/${l}` || pathname.startsWith(`/${l}/`),
