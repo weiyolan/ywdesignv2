@@ -2,6 +2,7 @@ import { Hero } from "@/components/home/Hero";
 import { Capabilities } from "@/components/home/Capabilities";
 import { StackDeepDive } from "@/components/home/StackDeepDive";
 import { SelectedWork } from "@/components/home/SelectedWork";
+import { ServicesBand } from "@/components/home/ServicesBand";
 import { AiManifesto } from "@/components/home/AiManifesto";
 import { ProcessTimeline } from "@/components/home/ProcessTimeline";
 import { Contact } from "@/components/home/Contact";
@@ -40,6 +41,7 @@ export default async function HomePage({
       <Capabilities lang={lang} />
       <StackDeepDive />
       <SelectedWork />
+      <ServicesBand lang={lang} />
       <AiManifesto lang={lang} />
       <ProcessTimeline />
       <Contact lang={lang} />

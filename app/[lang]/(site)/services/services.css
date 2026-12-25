@@ -15,9 +15,14 @@
 @media(max-width:920px){.svc-cards{grid-template-columns:1fr}}
 .svc-card{min-height:280px;text-decoration:none;color:inherit;height:100%}
 .svc-card .n{font-family:var(--mono);font-size:12px;color:var(--accent);margin-bottom:auto}
-.svc-card h2{font-family:var(--display);font-weight:700;font-size:28px;line-height:1.1;letter-spacing:-.015em;margin:26px 0 10px}
+.svc-card :is(h2,h3){font-family:var(--display);font-weight:700;font-size:28px;line-height:1.1;letter-spacing:-.015em;margin:26px 0 10px}
 .svc-card .more,.svc-case .more{font-family:var(--mono);font-size:12px;color:var(--text-2);margin-top:18px}
 .svc-card:hover .more,.svc-case:hover .more{color:var(--accent)}
+
+/* text links under cards / lists */
+.svc-links{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:28px;font-family:var(--mono);font-size:13px}
+.svc-links a{color:var(--text-2);text-decoration:none}
+.svc-links a:hover{color:var(--accent)}
 
 /* sections */
 .svc-sec{padding:72px 0}
@@ -32,6 +37,9 @@
 .svc-included li{padding:15px 0 15px 30px;border-bottom:1px solid var(--line);position:relative;
   font-size:16px;color:var(--text)}
 .svc-included li::before{content:"✓";position:absolute;left:2px;top:15px;font-family:var(--mono);color:var(--accent)}
+.svc-fit p{margin:0 0 6px;line-height:1.55}
+.svc-fit a{color:var(--accent);text-decoration:none}
+.svc-fit a:hover{text-decoration:underline}
 .svc-process{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:20px}
 .svc-process li{display:grid;grid-template-columns:42px 1fr;gap:12px}
 .svc-process .n{font-family:var(--mono);font-size:12px;color:var(--accent);padding-top:4px}

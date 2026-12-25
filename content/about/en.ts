@@ -75,6 +75,10 @@ export const about = {
       { t: "computer science", accent: true },
       { t: " to inspire and motivate the many. By building digital tools that leverage the internet, more people can understand the ideas that will change the world." },
     ] as Seg[],
+    links: [
+      { label: "See what I build", href: "/services" },
+      { label: "See my work", href: "/work" },
+    ],
   },
 
   vision: {

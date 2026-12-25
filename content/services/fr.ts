@@ -1,5 +1,5 @@
 // FR service pages — mirrors `services` in ./en.
-import type { Service, Services } from "./en";
+import type { Faq, Service, Services } from "./en";
 
 export const servicesFR = {
   hub: {
@@ -13,6 +13,12 @@ export const servicesFR = {
     intro:
       "Trois façons de travailler ensemble — toujours codé à la main de zéro, multilingue et optimisé SEO, avec un CMS que vous modifiez vous-même.",
     more: "En savoir plus",
+    faq: [
+      { q: "Comment sont fixés les prix ?", a: "Tout commence par un appel de découverte gratuit. Vous recevez ensuite un devis à prix fixe selon le nombre de pages, de langues et de fonctionnalités : vous connaissez le coût total avant le début des travaux." },
+      { q: "Je ne sais pas quel service choisir. Que faire ?", a: "Dites-moi ce que vous avez aujourd’hui et ce qui doit changer. Si votre site actuel a des contenus ou un référencement à conserver, c’est souvent une refonte ; si vous vendez en ligne, une boutique ; sinon, un site sur mesure. On tranche ensemble lors de l’appel de découverte." },
+      { q: "Peut-on combiner plusieurs services ?", a: "Oui. Une refonte peut intégrer une boutique, et un site sur mesure peut démarrer petit puis accueillir la vente en ligne plus tard — même code, même CMS." },
+      { q: "Avec qui vais-je travailler ?", a: "Avec moi, du premier appel à la mise en ligne et après. Je conçois le design et j’écris le code moi-même, en français, en anglais ou en néerlandais." },
+    ] as Faq[],
   },
   labels: {
     points: "Pourquoi ça marche",
@@ -21,6 +27,9 @@ export const servicesFR = {
     cases: "La preuve, en production",
     faq: "Questions fréquentes",
     caseStudy: "Étude de cas",
+    fit: "Lequel vous correspond ?",
+    tech: "La technologie derrière vos pages",
+    delivered: "Prestation réalisée",
   },
   items: [
     {
@@ -37,6 +46,7 @@ export const servicesFR = {
         sub: "Pas de template, pas de page builder. Un site pensé pour votre marque et vos visiteurs, codé à la main pour la vitesse et le référencement — puis livré avec un CMS que vous modifiez vous-même.",
       },
       card: "Un site vitrine ou d’entreprise pensé pour vous — rapide, multilingue et bien référencé.",
+      fit: "Vous vous lancez, ou votre activité mérite mieux qu’une simple page de présentation. Il vous faut un site qui explique ce que vous faites et génère des demandes. En général 4 à 8 semaines.",
       points: [
         { h: "Rapide par défaut", p: "Pages statiques, images optimisées, aucun plugin superflu — des scores Lighthouse au sommet et un site instantané sur mobile." },
         { h: "Trouvé sur Google", p: "Code propre, données structurées, sitemaps et métadonnées par langue intégrés dès le premier jour, pas ajoutés après coup." },
@@ -51,7 +61,7 @@ export const servicesFR = {
         "SEO technique & statistiques",
         "Hébergement, nom de domaine & mise en ligne",
       ],
-      cases: ["milo", "bermuda", "automatx"],
+      cases: ["milo", "bermuda", "automatx", "yoga", "analoog"],
       faq: [
         { q: "Combien de temps pour créer un site sur mesure ?", a: "La plupart des sites vitrines ou d’entreprise demandent 4 à 8 semaines entre la découverte et la mise en ligne, selon le nombre de pages, de langues et la disponibilité des contenus." },
         { q: "Combien coûte un site web ?", a: "Chaque site fait l’objet d’un devis à prix fixe après un appel de découverte gratuit — vous connaissez le coût total avant le début des travaux. Aucune mauvaise surprise." },
@@ -74,6 +84,7 @@ export const servicesFR = {
         sub: "Une boutique pensée autour de vos produits, avec un paiement Stripe sans friction — rapide sur chaque téléphone, traduite pour chaque marché et gérée depuis un seul CMS.",
       },
       card: "Une boutique sur mesure avec paiement Stripe — rapide, multilingue et pensée pour convertir.",
+      fit: "Vous vendez des produits et voulez que vos clients paient en ligne, dans leur langue et leur devise. En général 6 à 10 semaines.",
       points: [
         { h: "Un paiement qui convertit", p: "Stripe Checkout avec Apple Pay, Google Pay, cartes et Twint — sécurisé, conforme SCA et en un geste sur mobile." },
         { h: "La vitesse, c’est du chiffre", p: "Chaque seconde coûte des ventes. Les fiches produits sont pré-générées et les images optimisées pour s’afficher instantanément." },
@@ -111,6 +122,7 @@ export const servicesFR = {
         sub: "Votre site WordPress, Wix ou Squarespace est devenu lent ou limité ? Je le reconstruis de zéro — nouveau design, vraie vitesse — et je migre vos contenus et votre référencement avec.",
       },
       card: "Quittez WordPress, Wix ou Squarespace pour un site rapide codé à la main — référencement conservé.",
+      fit: "Vous avez déjà un site, mais il est lent, daté ou difficile à modifier — et vous ne voulez pas perdre le référencement acquis. En général 5 à 10 semaines.",
       points: [
         { h: "Référencement conservé", p: "Chaque ancienne URL est répertoriée et redirigée, les métadonnées reprises et le sitemap renvoyé — Google vous suit sur le nouveau site." },
         { h: "Contenus migrés", p: "Pages, articles, images et traductions transférés dans un CMS moderne, et nettoyés au passage." },

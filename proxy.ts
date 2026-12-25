@@ -37,6 +37,11 @@ const LEGACY: Record<string, string> = {
   "/contact": "/#contact",
 };
 
+// Every redirect here depends on Accept-Language, so caches must key on it.
+function redirect(url: URL, status: 307 | 308) {
+  return NextResponse.redirect(url, { status, headers: { Vary: "Accept-Language" } });
+}
+
 export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
 
@@ -46,7 +51,7 @@ export function proxy(request: NextRequest) {
     const [path, hash] = legacy.split("#");
     url.pathname = `/${getLocale(request)}${path === "/" ? "" : path}`;
     url.hash = hash ?? "";
-    return NextResponse.redirect(url, 308);
+    return redirect(url, 308);
   }
 
   const hasLocale = locales.some(
@@ -56,9 +61,10 @@ export function proxy(request: NextRequest) {
 
   const locale = getLocale(request);
   request.nextUrl.pathname = `/${locale}${pathname}`;
-  // 308 (permanent) so search engines consolidate ranking onto the locale URLs.
-  // All internal links are already locale-prefixed; the switcher stays available.
-  return NextResponse.redirect(request.nextUrl, 308);
+  // "/" is a language picker, so 307: browsers cache a 308 and would pin the first
+  // language they were sent to. Other unprefixed paths are old URLs → 308, so
+  // search engines consolidate ranking onto the locale URLs.
+  return redirect(request.nextUrl, pathname === "/" ? 307 : 308);
 }
 
 export const config = {

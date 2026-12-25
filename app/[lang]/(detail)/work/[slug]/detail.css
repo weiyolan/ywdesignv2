@@ -92,6 +92,7 @@
 .pager .nm{font-family:var(--display);font-weight:700;font-size:24px;color:var(--text)}
 .pager a:hover .nm{color:var(--accent)}
 .pager .next{text-align:right;align-items:flex-end}
+.pager.solo{grid-template-columns:1fr;margin-top:0}
 @media(max-width:600px){.pager{grid-template-columns:1fr}}
 
 /* footer slim */

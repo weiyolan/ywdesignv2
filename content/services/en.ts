@@ -15,9 +15,10 @@ export type Service = {
   seo: { title: string; description: string };
   hero: { eyebrow: string; h1: Seg[][]; sub: string };
   card: string; // one-liner on the hub
+  fit: string; // "which one fits you?" on the hub
   points: ServicePoint[];
   included: string[];
-  cases: string[]; // work slugs (content/work)
+  cases: string[]; // work slugs (content/work); also drives the case study → service link
   faq: Faq[];
 };
 
@@ -33,6 +34,12 @@ export const services = {
     intro:
       "Three ways to work together — each hand-coded from scratch, multilingual and SEO-ready, with a CMS you can edit yourself.",
     more: "Learn more",
+    faq: [
+      { q: "How does pricing work?", a: "We start with a free discovery call. You then get a fixed quote based on the number of pages, languages and features, so you know the full cost before any work starts." },
+      { q: "I'm not sure which service I need. What now?", a: "Tell me what you have today and what should change. If your current site has content or rankings worth keeping, it's usually a redesign; if you sell online, a store; otherwise a custom website. We settle it on the discovery call." },
+      { q: "Can you combine services?", a: "Yes. A redesign can add a store, and a custom website can start small and gain a shop later — it's the same codebase and the same CMS." },
+      { q: "Who will I be working with?", a: "With me, from the first call to launch and after. I design and write the code myself, in English, French or Dutch." },
+    ] as Faq[],
   },
   labels: {
     points: "Why it works",
@@ -41,6 +48,9 @@ export const services = {
     cases: "Proof, in production",
     faq: "Questions",
     caseStudy: "Case study",
+    fit: "Which one fits you?",
+    tech: "The technology behind it",
+    delivered: "Service delivered",
   },
   items: [
     {
@@ -57,6 +67,7 @@ export const services = {
         sub: "No templates, no page builders. A site designed around your brand and your visitors, hand-coded for speed and search — then handed over with a CMS you can edit yourself.",
       },
       card: "A brand or business site designed around you — fast, multilingual and ranking.",
+      fit: "You're starting out, or your business has outgrown a one-page presence. You need a site that explains what you do and brings in enquiries. Usually 4 to 8 weeks.",
       points: [
         { h: "Fast by default", p: "Static pages, optimised images and no plugin bloat — top Lighthouse scores and a site that feels instant on mobile." },
         { h: "Found on Google", p: "Clean markup, structured data, sitemaps and per-language metadata built in from day one, not bolted on." },
@@ -71,7 +82,7 @@ export const services = {
         "Technical SEO & analytics",
         "Hosting, domain & launch",
       ],
-      cases: ["milo", "bermuda", "automatx"],
+      cases: ["milo", "bermuda", "automatx", "yoga", "analoog"],
       faq: [
         { q: "How long does a custom website take?", a: "Most brand or business sites take 4 to 8 weeks from discovery to launch, depending on the number of pages, languages and how quickly content is ready." },
         { q: "How much does a website cost?", a: "Every site is quoted at a fixed price after a free discovery call — you know the full cost before any work starts. No hourly surprises." },
@@ -94,6 +105,7 @@ export const services = {
         sub: "A storefront designed around your products, with a frictionless Stripe checkout — fast on every phone, translated for every market, and managed from one CMS.",
       },
       card: "A custom storefront with Stripe checkout — fast, multilingual and conversion-focused.",
+      fit: "You sell products and want customers to pay online, in their own language and currency. Usually 6 to 10 weeks.",
       points: [
         { h: "Checkout that converts", p: "Stripe Checkout with Apple Pay, Google Pay, cards and Twint — secure, SCA-ready and one tap on mobile." },
         { h: "Speed is revenue", p: "Every second costs sales. Product pages are pre-rendered and image-optimised so they load before the visitor blinks." },
@@ -131,6 +143,7 @@ export const services = {
         sub: "Outgrown a slow WordPress, Wix or Squarespace site? I rebuild it from scratch — new design, real speed — and migrate your content and rankings with it.",
       },
       card: "Move off WordPress, Wix or Squarespace to a fast, hand-coded site — rankings kept.",
+      fit: "You already have a site, but it's slow, dated or hard to edit — and you don't want to lose the rankings it has earned. Usually 5 to 10 weeks.",
       points: [
         { h: "Rankings kept", p: "Every old URL is mapped and redirected, metadata carried over and the sitemap resubmitted — so Google follows you to the new site." },
         { h: "Content migrated", p: "Pages, posts, images and translations moved into a modern CMS, cleaned up on the way." },

@@ -69,6 +69,10 @@ export const aboutFR = {
       { t: "informatique", accent: true },
       { t: " au service de l’inspiration et de la motivation du plus grand nombre. En créant des outils numériques qui tirent parti d’internet, davantage de personnes peuvent comprendre les idées qui changeront le monde." },
     ] as Seg[],
+    links: [
+      { label: "Voir ce que je construis", href: "/services" },
+      { label: "Voir mes réalisations", href: "/work" },
+    ],
   },
 
   vision: {

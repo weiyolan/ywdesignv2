@@ -137,6 +137,11 @@ export default async function ServicePage({ params }: { params: Params }) {
                 </Reveal>
               ))}
             </ul>
+            <div className="svc-links">
+              <Link href={localizedHref("/technology", lang)}>
+                {labels.tech} <span className="arr">→</span>
+              </Link>
+            </div>
           </div>
           <div>
             <Reveal as="h2" className="eyebrow svc-label">

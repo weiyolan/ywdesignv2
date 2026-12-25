@@ -16,6 +16,10 @@
   `lib/landings.ts` (slug map) + `content/landing/*` (copy) + `app/[lang]/(site)/[landing]`.
   Live: `/fr/creation-site-web-belgique` ↔ `/nl/website-laten-maken-belgie`. Add a market by
   adding an id + slugs there and its copy; sitemap, hreflang and the locale switcher follow.
+- Internal links (in `<main>`): home → services + geo landing (`components/home/ServicesBand.tsx`),
+  case study → its service (`components/work/ServiceLink.tsx`, driven by `cases` in
+  `content/services/*`: list every new case study there), about → services/work, services → technology
+- `/` → locale is a 307 with `Vary: Accept-Language` (`proxy.ts`); other unprefixed URLs stay 308
 - Redirects: legacy v1 URLs (`/aboutme`, `/roadmap`, `/contact`) with a locale prefix in `next.config.ts`
   (unprefixed ones in `proxy.ts`, since Netlify runs it before config redirects).
   `http://www` → apex is Netlify's built-in redirect (runs before netlify.toml rules; not changeable)

@@ -10,6 +10,7 @@ import { corben, mulish } from "@/lib/projectFonts";
 import { DetailHero } from "@/components/work/DetailHero";
 import { DetailMedia } from "@/components/work/DetailMedia";
 import { Section } from "@/components/work/Section";
+import { ServiceLink } from "@/components/work/ServiceLink";
 import { Pager } from "@/components/work/Pager";
 
 const SLUGS = new Set<string>(order);
@@ -125,6 +126,7 @@ export default async function ProjectPage({
         />
       ))}
 
+      <ServiceLink slug={slug} lang={lang as Locale} />
       <Pager slug={slug} lang={lang as Locale} />
     </main>
   );

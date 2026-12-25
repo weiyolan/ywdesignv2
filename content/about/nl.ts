@@ -69,6 +69,10 @@ export const aboutNL = {
       { t: "computerwetenschappen", accent: true },
       { t: " gebruiken om velen te inspireren en te motiveren. Door digitale tools te bouwen die het internet benutten, kunnen meer mensen de ideeën begrijpen die de wereld zullen veranderen." },
     ] as Seg[],
+    links: [
+      { label: "Bekijk wat ik bouw", href: "/services" },
+      { label: "Bekijk mijn werk", href: "/work" },
+    ],
   },
 
   vision: {
